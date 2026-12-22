@@ -1,0 +1,25 @@
+# Modèle à proposer dans https://gitlab.com/fdroid/fdroiddata (metadata/io.github.cagret.faufil.yml).
+# Les boutons Pinterest et Instagram peuvent valoir la mention NonFreeNet : l'annoncer dans la demande.
+Categories:
+  - Inventory
+License: GPL-3.0-or-later
+SourceCode: https://github.com/cagret/Faufil
+IssueTracker: https://github.com/cagret/Faufil/issues
+
+AutoName: Faufil
+
+RepoType: git
+Repo: https://github.com/cagret/Faufil.git
+
+Builds:
+  - versionName: 0.1.0
+    versionCode: 1
+    commit: v0.1.0
+    subdir: app
+    gradle:
+      - yes
+
+AutoUpdateMode: Version
+UpdateCheckMode: Tags
+CurrentVersion: 0.1.0
+CurrentVersionCode: 1

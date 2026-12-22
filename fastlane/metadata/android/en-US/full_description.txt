@@ -1,0 +1,14 @@
+Faufil is a library for your PDF sewing patterns. Drop in a file: the app reads its name and files it in the right place.
+
+* Recognises the garment type, brand, audience, sizes and format (A4, A0, US Letter, projector), in English and French
+* Groups the files of a single pattern: A4, A0, instructions
+* Accepts PDFs, the ZIPs you get when buying, and whole folders
+* Receives files from the picker, the Share menu or drag and drop
+* Cards for your paper patterns, with where they are kept
+* Progress (to sew, in progress, sewn), free tags and cover photos
+* Looks up sewn examples on Pinterest and Instagram, and keeps links on the pattern's card
+* Instant search by name, brand, size, audience or note
+* Your sorted library also shows up in Android's Files app
+* Backs up to a plain ZIP organised in folders
+
+No permissions, no Internet access (links open in your browser or the matching app), no account, no ads, no tracking.

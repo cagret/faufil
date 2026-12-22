@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="paper">#10151F</color>
+    <color name="surface">#1C2432</color>
+    <color name="ink">#EDF1F7</color>
+    <color name="ink_soft">#A7B2C3</color>
+    <color name="chalk">#A3B8FF</color>
+    <color name="chalk_soft">#2A3760</color>
+    <color name="on_chalk">#101C4A</color>
+    <color name="todo">#2A3760</color>
+    <color name="on_todo">#C6D3FF</color>
+    <color name="doing">#4D3A14</color>
+    <color name="on_doing">#FFDC9C</color>
+    <color name="done">#174A30</color>
+    <color name="on_done">#B4F0CC</color>
+</resources>

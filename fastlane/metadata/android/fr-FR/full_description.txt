@@ -1,0 +1,14 @@
+Faufil est une bibliothèque pour vos patrons de couture en PDF. Déposez un fichier : l'app lit son nom et le range au bon endroit.
+
+* Reconnaît le rayon (robe, jupe, sac…), la marque, le public, les tailles et le format (A4, A0, US Letter, projecteur), en français et en anglais
+* Regroupe les fichiers d'un même patron : A4, A0, livret
+* Accepte les PDF, les ZIP reçus à l'achat et des dossiers entiers
+* Reçoit les fichiers par le sélecteur, le menu « Partager » ou le glisser-déposer
+* Fiches pour vos patrons papier, avec leur emplacement
+* Suivi à coudre, en cours, cousu ; étiquettes libres ; photo de couverture
+* Recherche de modèles cousus sur Pinterest et Instagram, et liens gardés sur la fiche du patron
+* Recherche instantanée par nom, marque, taille, public ou note
+* Bibliothèque visible, déjà rangée, dans l'app Fichiers d'Android
+* Sauvegarde en ZIP lisible partout, organisé en dossiers
+
+Aucune permission, aucun accès à Internet (les liens s'ouvrent dans votre navigateur ou l'app concernée), aucun compte, aucune publicité, aucun pistage.

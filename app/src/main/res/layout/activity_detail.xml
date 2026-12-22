@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/root" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="56dp" android:gravity="center_vertical" android:orientation="horizontal">
+        <ImageButton android:id="@+id/back" android:layout_width="56dp" android:layout_height="56dp" android:background="?android:selectableItemBackgroundBorderless" android:contentDescription="@string/back" android:src="@drawable/ic_back" />
+        <TextView android:id="@+id/title" style="@style/Title" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:ellipsize="end" android:maxLines="1" android:textSize="20sp" />
+        <ImageButton android:id="@+id/edit" android:layout_width="52dp" android:layout_height="56dp" android:background="?android:selectableItemBackgroundBorderless" android:contentDescription="@string/edit" android:src="@drawable/ic_edit" /><ImageButton android:id="@+id/more" android:layout_width="52dp" android:layout_height="56dp" android:background="?android:selectableItemBackgroundBorderless" android:contentDescription="@string/more" android:src="@drawable/ic_more" />
+    </LinearLayout>
+    <ScrollView android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:paddingBottom="32dp">
+            <LinearLayout android:id="@+id/hero" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginStart="16dp" android:layout_marginEnd="16dp" android:background="@drawable/card" android:orientation="vertical">
+                <org.faufil.ui.CoverView android:id="@+id/cover" android:layout_width="match_parent" android:layout_height="340dp" android:contentDescription="@string/cover_change" android:foreground="?android:selectableItemBackground" android:scaleType="fitCenter" />
+                <org.faufil.ui.StitchView android:id="@+id/stitch" android:layout_width="match_parent" android:layout_height="14dp" />
+            </LinearLayout>
+            <TextView android:id="@+id/name" style="@style/Title" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20dp" android:paddingStart="16dp" android:paddingEnd="16dp" android:textIsSelectable="true" android:textSize="30sp" />
+            <TextView android:id="@+id/brand" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="2dp" android:paddingStart="16dp" android:paddingEnd="16dp" android:textColor="@color/ink_soft" android:textSize="17sp" />
+            <Button android:id="@+id/sort" style="@style/ButtonQuiet" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="16dp" android:layout_marginTop="12dp" android:text="@string/sort_now" android:visibility="gone" />
+            <HorizontalScrollView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:clipToPadding="false" android:contentDescription="@string/status" android:paddingStart="16dp" android:paddingEnd="8dp" android:scrollbars="none">
+                <LinearLayout android:id="@+id/status" android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="horizontal" />
+            </HorizontalScrollView>
+            <TextView style="@style/Section" android:text="@string/about_pattern" />
+            <LinearLayout android:id="@+id/info" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginStart="16dp" android:layout_marginEnd="16dp" android:background="@drawable/card" android:orientation="vertical" android:paddingTop="6dp" android:paddingBottom="6dp" />
+            <TextView style="@style/Section" android:text="@string/inspiration" />
+            <TextView android:id="@+id/links_hint" android:layout_width="match_parent" android:layout_height="wrap_content" android:lineSpacingMultiplier="1.15" android:paddingStart="16dp" android:paddingEnd="16dp" android:paddingBottom="4dp" android:text="@string/links_hint" android:textColor="@color/ink_soft" android:textSize="15sp" />
+            <LinearLayout android:id="@+id/links" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginStart="16dp" android:layout_marginEnd="16dp" android:background="@drawable/card" android:orientation="vertical" android:layout_marginBottom="4dp" />
+            <HorizontalScrollView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:clipToPadding="false" android:paddingStart="16dp" android:paddingEnd="8dp" android:scrollbars="none">
+                <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="horizontal">
+                    <Button android:id="@+id/pinterest" style="@style/ButtonQuiet" android:layout_width="wrap_content" android:layout_height="wrap_content" android:drawableStart="@drawable/ic_search" android:drawablePadding="6dp" android:paddingStart="14dp" android:paddingEnd="16dp" android:drawableTint="@color/on_todo" android:text="@string/on_pinterest" android:layout_marginEnd="8dp" />
+                    <Button android:id="@+id/instagram" style="@style/ButtonQuiet" android:layout_width="wrap_content" android:layout_height="wrap_content" android:drawableStart="@drawable/ic_search" android:drawablePadding="6dp" android:paddingStart="14dp" android:paddingEnd="16dp" android:drawableTint="@color/on_todo" android:text="@string/on_instagram" android:layout_marginEnd="8dp" />
+                    <Button android:id="@+id/add_link" style="@style/ButtonQuiet" android:layout_width="wrap_content" android:layout_height="wrap_content" android:drawableStart="@drawable/ic_link" android:drawablePadding="6dp" android:paddingStart="14dp" android:paddingEnd="16dp" android:drawableTint="@color/on_todo" android:text="@string/link_short" android:layout_marginEnd="8dp" />
+                </LinearLayout>
+            </HorizontalScrollView>
+            <TextView style="@style/Section" android:text="@string/files" />
+            <LinearLayout android:id="@+id/files" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginStart="16dp" android:layout_marginEnd="16dp" android:background="@drawable/card" android:orientation="vertical" />
+            <Button android:id="@+id/add_file" style="@style/ButtonQuiet" android:layout_width="wrap_content" android:layout_height="wrap_content" android:drawableStart="@drawable/ic_add" android:drawablePadding="8dp" android:drawableTint="@color/on_todo" android:text="@string/add_file" android:layout_marginStart="16dp" android:layout_marginTop="12dp" />
+            <TextView style="@style/Section" android:text="@string/notes" />
+            <TextView android:id="@+id/notes" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginStart="16dp" android:layout_marginEnd="16dp" android:background="@drawable/card" android:lineSpacingMultiplier="1.2" android:padding="18dp" android:textColor="@color/ink" android:textSize="16sp" />
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:minHeight="80dp" android:paddingTop="8dp" android:paddingEnd="16dp" android:paddingBottom="8dp">
+    <org.faufil.ui.StitchView android:id="@+id/stitch" android:layout_width="32dp" android:layout_height="60dp" />
+    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+        <TextView android:id="@+id/name" android:layout_width="match_parent" android:layout_height="wrap_content" android:fontFamily="sans-serif-medium" android:textColor="@color/ink" android:textSize="17sp" />
+        <TextView android:id="@+id/line1" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="2dp" android:textColor="@color/ink_soft" android:textSize="14sp" />
+        <TextView android:id="@+id/line2" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="2dp" android:ellipsize="middle" android:singleLine="true" android:textColor="@color/ink_soft" android:textSize="14sp" />
+    </LinearLayout>
+    <Button android:id="@+id/sort" style="@style/ButtonQuiet" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="8dp" android:focusable="false" android:text="@string/sort_now" android:visibility="gone" />
+</LinearLayout>

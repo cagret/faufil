@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:paddingTop="8dp" android:paddingBottom="8dp">
+    <LinearLayout android:id="@+id/option_files" android:layout_width="match_parent" android:layout_height="wrap_content" android:background="?android:selectableItemBackground" android:focusable="true" android:gravity="center_vertical" android:minHeight="76dp" android:orientation="horizontal" android:paddingStart="24dp" android:paddingTop="8dp" android:paddingEnd="24dp" android:paddingBottom="8dp">
+        <ImageView android:layout_width="28dp" android:layout_height="28dp" android:importantForAccessibility="no" android:src="@drawable/ic_sheet" />
+        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginStart="20dp" android:layout_weight="1" android:orientation="vertical">
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:fontFamily="sans-serif-medium" android:text="@string/option_files" android:textColor="@color/ink" android:textSize="17sp" />
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="2dp" android:text="@string/option_files_text" android:textColor="@color/ink_soft" android:textSize="14sp" />
+        </LinearLayout>
+    </LinearLayout>
+    <LinearLayout android:id="@+id/option_folder" android:layout_width="match_parent" android:layout_height="wrap_content" android:background="?android:selectableItemBackground" android:focusable="true" android:gravity="center_vertical" android:minHeight="76dp" android:orientation="horizontal" android:paddingStart="24dp" android:paddingTop="8dp" android:paddingEnd="24dp" android:paddingBottom="8dp">
+        <ImageView android:layout_width="28dp" android:layout_height="28dp" android:importantForAccessibility="no" android:src="@drawable/ic_folder" />
+        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginStart="20dp" android:layout_weight="1" android:orientation="vertical">
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:fontFamily="sans-serif-medium" android:text="@string/option_folder" android:textColor="@color/ink" android:textSize="17sp" />
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="2dp" android:text="@string/option_folder_text" android:textColor="@color/ink_soft" android:textSize="14sp" />
+        </LinearLayout>
+    </LinearLayout>
+    <LinearLayout android:id="@+id/option_paper" android:layout_width="match_parent" android:layout_height="wrap_content" android:background="?android:selectableItemBackground" android:focusable="true" android:gravity="center_vertical" android:minHeight="76dp" android:orientation="horizontal" android:paddingStart="24dp" android:paddingTop="8dp" android:paddingEnd="24dp" android:paddingBottom="8dp">
+        <ImageView android:layout_width="28dp" android:layout_height="28dp" android:importantForAccessibility="no" android:src="@drawable/ic_envelope" />
+        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginStart="20dp" android:layout_weight="1" android:orientation="vertical">
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:fontFamily="sans-serif-medium" android:text="@string/option_paper" android:textColor="@color/ink" android:textSize="17sp" />
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="2dp" android:text="@string/option_paper_text" android:textColor="@color/ink_soft" android:textSize="14sp" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>
