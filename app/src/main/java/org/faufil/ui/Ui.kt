@@ -137,11 +137,14 @@ fun Activity.browse(url: String) = try {
     Toast.makeText(this, R.string.no_browser, Toast.LENGTH_LONG).show()
 }
 
-/** Où trouver des patrons. « Libre » et « gratuit » ne donnent pas les mêmes droits : la description le précise. */
-enum class Site(val title: String, val about: Int, val url: String) {
-    FREESEWING("FreeSewing", R.string.site_freesewing, "https://freesewing.eu/designs/"),
-    MOOD("Mood Sewciety", R.string.site_mood, "https://blog.moodfabrics.com/category/free-sewing-patterns/"),
-    PEPPERMINT("Peppermint Magazine", R.string.site_peppermint, "https://peppermintmag.com/sewing-school/?pattern-category=free"),
+/** Où trouver des patrons. [direct] : le PDF s'obtient sans compte, e-mail ni panier ; sinon la description dit ce qui est demandé. */
+enum class Site(val title: String, val about: Int, val direct: Boolean, val url: String) {
+    MONDIAL_TISSUS("Mondial Tissus", R.string.site_mondial, true, "https://www.mondialtissus.fr/patrons/patron-de-couture-gratuit.html"),
+    AUTUMN("It's Always Autumn", R.string.site_autumn, true, "https://www.itsalwaysautumn.com/category/sewing/patterns"),
+    DK("The Sewing Book (DK)", R.string.site_dk, true, "https://dk.com/blogs/resources/the-sewing-book-patterns"),
+    FREESEWING("FreeSewing", R.string.site_freesewing, false, "https://freesewing.eu/designs/"),
+    MOOD("Mood Sewciety", R.string.site_mood, false, "https://blog.moodfabrics.com/category/free-sewing-patterns/"),
+    PEPPERMINT("Peppermint Magazine", R.string.site_peppermint, false, "https://peppermintmag.com/sewing-school/?pattern-category=free"),
 }
 
 /** Intercepte le geste retour tant que [enabled] est vrai, sur toutes les versions d'Android. */

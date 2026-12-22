@@ -149,9 +149,14 @@
     <string name="option_find">Find free patterns</string>
     <string name="option_find_text">Sites where you can download some at no cost</string>
     <string name="sites_hint">Download the PDF in your browser, then share it to Faufil: it files itself.</string>
-    <string name="site_freesewing">Open source and made to your measurements.</string>
-    <string name="site_mood">Free of charge, from a fabric shop.</string>
-    <string name="site_peppermint">Free of charge, from a magazine.</string>
+    <string name="sites_direct">Direct PDF download</string>
+    <string name="sites_steps">Free, with an extra step</string>
+    <string name="site_mondial">Clothes and accessories, in French. No account, no email.</string>
+    <string name="site_autumn">Women\'s and children\'s clothes. No account, no email.</string>
+    <string name="site_dk">Five projects. Instructions are in the book, sold separately.</string>
+    <string name="site_freesewing">Open source patterns. Asks for your measurements.</string>
+    <string name="site_mood">Email required: the link is sent to you.</string>
+    <string name="site_peppermint">Zero-cost checkout, and newsletter sign-up.</string>
     <plurals name="pages"><item quantity="one">%d page</item><item quantity="other">%d pages</item></plurals>
     <plurals name="filed"><item quantity="one">%d item filed</item><item quantity="other">%d items filed</item></plurals>
     <plurals name="to_check"><item quantity="one">%d to check</item><item quantity="other">%d to check</item></plurals>

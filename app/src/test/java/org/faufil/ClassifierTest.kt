@@ -15,6 +15,12 @@ class ClassifierTest {
         assertEquals(file, listOf(category, brand, name, sizes, format), listOf(r.category, r.brand, r.name, r.sizes, r.format))
     }
 
+    @Test fun nomsMondialTissus() {
+        check("VESTE-MATELASSEE_A4_PATRON.pdf", VESTE, null, "Veste Matelassee", null, Format.A4)
+        check("patron_A4_ma_blouse_Giulia.pdf", g("blouse.pdf").category, null, "Blouse Giulia", null, Format.A4)
+        check("Ma_Robe_Penelope_patrona4_2.pdf", ROBE, null, "Robe Penelope", null, Format.A4)
+    }
+
     @Test fun nomsCourants() {
         check("Deer&Doe - Robe Magnolia - 34-46 - A4.pdf", ROBE, "Deer & Doe", "Robe Magnolia", "34–46", Format.A4)
         check("deer-and-doe_magnolia_dress_A0.pdf", ROBE, "Deer & Doe", "Magnolia Dress", null, Format.A0)

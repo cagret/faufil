@@ -111,6 +111,9 @@ object Classifier {
             .replace("%20", " ").replace(copyNumber, " ")
             .replace(Regex("(?<=\\p{Ll})(?=\\p{Lu})"), " ")
             .replace('_', ' ').replace(Regex("[\\[\\](){},;]"), " ")
+            // « patrona4 2 » : format collé au mot, puis numéro de copie ajouté par le site.
+            .replace(Regex("(?i)\\b(patron|pattern)(?=a[034]\\b)"), "$1 ")
+            .replace(Regex("(?i)(?<=\\ba[034])\\s+\\d\\s*$"), "")
         listOf(date, longNumber, version, pages).forEach { s = s.replace(it, " ") }
 
         var sizes: String? = null
@@ -161,6 +164,8 @@ object Classifier {
         cut(tokens, noiseIndex) { !it.isCategory }
         val brand = knownBrand ?: cutLeadingBrand(tokens)
         while (tokens.isNotEmpty() && tokens.first().norm in Vocabulary.connectors) tokens.removeAt(0)
+        // « Ma robe Pénélope » : le possessif ne fait pas partie du nom.
+        if (tokens.size > 1 && tokens[0].norm in setOf("ma", "mon", "mes") && tokens[1].isCategory) tokens.removeAt(0)
         while (tokens.isNotEmpty() && tokens.last().norm in Vocabulary.connectors) tokens.removeAt(tokens.lastIndex)
 
         val key = tokens.filter { !it.isCategory && it.norm !in Vocabulary.connectors }.joinToString(" ") { it.norm }

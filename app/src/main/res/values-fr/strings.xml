@@ -148,9 +148,14 @@
     <string name="option_find">Trouver des patrons libres</string>
     <string name="option_find_text">Des sites où en télécharger sans payer</string>
     <string name="sites_hint">Téléchargez le PDF dans votre navigateur, puis partagez-le vers Faufil : il se range tout seul.</string>
-    <string name="site_freesewing">Libres et ajustés à vos mesures. En anglais.</string>
-    <string name="site_mood">Gratuits, offerts par un marchand de tissus. En anglais.</string>
-    <string name="site_peppermint">Gratuits, offerts par un magazine. En anglais.</string>
+    <string name="sites_direct">PDF en accès direct</string>
+    <string name="sites_steps">Gratuits, avec une étape en plus</string>
+    <string name="site_mondial">Vêtements et accessoires, en français. Ni compte, ni e-mail.</string>
+    <string name="site_autumn">Vêtements femme et enfant, en anglais. Ni compte, ni e-mail.</string>
+    <string name="site_dk">Cinq projets, en anglais. Explications dans le livre, vendu à part.</string>
+    <string name="site_freesewing">Patrons libres, en anglais. Demande vos mesures.</string>
+    <string name="site_mood">En anglais. E-mail demandé : le lien arrive par courriel.</string>
+    <string name="site_peppermint">En anglais. Passage en caisse à 0 € et inscription à la newsletter.</string>
     <plurals name="pages"><item quantity="one">%d page</item><item quantity="many">%d pages</item><item quantity="other">%d pages</item></plurals>
     <plurals name="filed"><item quantity="one">%d élément rangé</item><item quantity="many">%d éléments rangés</item><item quantity="other">%d éléments rangés</item></plurals>
     <plurals name="to_check"><item quantity="one">%d à vérifier</item><item quantity="many">%d à vérifier</item><item quantity="other">%d à vérifier</item></plurals>

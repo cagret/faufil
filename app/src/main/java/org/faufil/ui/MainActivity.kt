@@ -232,14 +232,15 @@ class MainActivity : Activity() {
     }
 
     private fun showSites() {
-        val content = layoutInflater.inflate(R.layout.dialog_sites, null) as LinearLayout
+        val content = layoutInflater.inflate(R.layout.dialog_sites, null)
         val dialog = AlertDialog.Builder(this).setTitle(R.string.option_find).setView(content).setNegativeButton(R.string.cancel, null).create()
         for (site in Site.entries) {
-            val v = layoutInflater.inflate(R.layout.item_site, content, false)
+            val group = content.findViewById<LinearLayout>(if (site.direct) R.id.sites_direct else R.id.sites_steps)
+            val v = layoutInflater.inflate(R.layout.item_site, group, false)
             v.findViewById<TextView>(R.id.name).text = site.title
             v.findViewById<TextView>(R.id.line1).setText(site.about)
             v.setOnClickListener { dialog.dismiss(); browse(site.url) }
-            content.addView(v)
+            group.addView(v)
         }
         dialog.show()
     }

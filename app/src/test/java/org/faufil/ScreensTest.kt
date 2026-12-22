@@ -72,9 +72,9 @@ class ScreensTest {
         waitFor("écran vide") { main.shown(R.id.empty_library) }
         main.findViewById<View>(R.id.option_find).performClick()
         val row = ShadowAlertDialog.getLatestAlertDialog().findViewById<TextView>(R.id.name)
-        assertEquals("FreeSewing", row.text)
+        assertEquals("Mondial Tissus", row.text)
         ((row.parent as View).parent as View).performClick()
-        assertEquals("https://freesewing.eu/designs/", shadowOf(main).nextStartedActivity.dataString)
+        assertEquals(Site.MONDIAL_TISSUS.url, shadowOf(main).nextStartedActivity.dataString)
         assertTrue(Site.entries.all { it.url.startsWith("https://") })
     }
 
