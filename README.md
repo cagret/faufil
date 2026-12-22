@@ -54,6 +54,13 @@ JDK 17 ou 21 et SDK Android 36 requis.
 ./gradlew testDebugUnitTest assembleDebug
 ```
 
+## Publier une version sur GitHub
+
+1. Augmenter `versionCode` et `versionName` dans `app/build.gradle.kts`, écrire les notes dans `fastlane/metadata/android/{fr-FR,en-US}/changelogs/<versionCode>.txt`, puis commiter.
+2. Lancer `./publier.sh` (ou `./publier.sh --pre` pour une préversion). Le script teste, compile et signe l'APK, attend votre accord, puis envoie le tag et crée la version avec [GitHub CLI](https://cli.github.com).
+
+La clé de signature reste hors du dépôt : `~/faufil-cle/faufil.jks` par défaut, ou le chemin donné par `FAUFIL_CLE`.
+
 ## Publier sur F-Droid
 
 1. Garder l'identifiant `io.github.cagret.faufil` : il ne peut plus changer après la première publication.
