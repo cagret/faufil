@@ -227,7 +227,21 @@ class MainActivity : Activity() {
         fun bind(id: Int, action: () -> Unit) = root.findViewById<View>(id).setOnClickListener { done(); action() }
         bind(R.id.option_files) { pick(true) }
         bind(R.id.option_folder) { launch(Intent(Intent.ACTION_OPEN_DOCUMENT_TREE), TREE) }
+        bind(R.id.option_find) { showSites() }
         bind(R.id.option_paper) { startActivity(EditActivity.intent(this, 0)) }
+    }
+
+    private fun showSites() {
+        val content = layoutInflater.inflate(R.layout.dialog_sites, null) as LinearLayout
+        val dialog = AlertDialog.Builder(this).setTitle(R.string.option_find).setView(content).setNegativeButton(R.string.cancel, null).create()
+        for (site in Site.entries) {
+            val v = layoutInflater.inflate(R.layout.item_site, content, false)
+            v.findViewById<TextView>(R.id.name).text = site.title
+            v.findViewById<TextView>(R.id.line1).setText(site.about)
+            v.setOnClickListener { dialog.dismiss(); browse(site.url) }
+            content.addView(v)
+        }
+        dialog.show()
     }
 
     private fun showMenu(anchor: View) = PopupMenu(this, anchor).run {

@@ -15,6 +15,8 @@ Une bibliothèque Android libre pour vos patrons de couture en PDF. Déposez un 
 
 Chaque fiche ouvre une recherche Pinterest ou Instagram au nom du patron. Partagez ensuite une publication vers Faufil : son lien rejoint la fiche, sans ses paramètres de pistage. Une image partagée, comme une capture d'écran, devient la photo du patron.
 
+**Ajouter → Trouver des patrons libres** ouvre quelques sites dans le navigateur, en distinguant les patrons libres des patrons simplement gratuits.
+
 Faufil n'affiche pas d'aperçu des liens : il faudrait un accès à Internet. Il confie l'adresse à l'app concernée ou au navigateur, et seulement quand vous touchez le bouton.
 
 ## Zéro Google, zéro réseau

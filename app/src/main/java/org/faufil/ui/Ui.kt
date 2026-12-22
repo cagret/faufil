@@ -2,10 +2,13 @@ package org.faufil.ui
 
 import android.app.Activity
 import android.app.AlertDialog
+import android.content.ActivityNotFoundException
 import android.content.Context
+import android.content.Intent
 import android.content.res.ColorStateList
 import android.graphics.Bitmap
 import android.graphics.drawable.LayerDrawable
+import android.net.Uri
 import android.os.Build
 import android.view.Gravity
 import android.view.View
@@ -15,6 +18,7 @@ import android.view.inputmethod.InputMethodManager
 import android.widget.ImageView
 import android.widget.LinearLayout
 import android.widget.TextView
+import android.widget.Toast
 import android.window.OnBackInvokedCallback
 import android.window.OnBackInvokedDispatcher
 import org.faufil.App
@@ -124,6 +128,20 @@ fun Activity.chooseShelf(p: Pattern, done: () -> Unit) {
             App.async({ library.pattern(p.id)?.let { library.save(it.copy(category = shelves[i])) } }) { done() }
         }
         .setNegativeButton(R.string.cancel, null).show()
+}
+
+/** L'app concernée si elle est installée, sinon le navigateur : Faufil lui-même n'a pas accès à Internet. */
+fun Activity.browse(url: String) = try {
+    startActivity(Intent(Intent.ACTION_VIEW, Uri.parse(url)).addCategory(Intent.CATEGORY_BROWSABLE))
+} catch (_: ActivityNotFoundException) {
+    Toast.makeText(this, R.string.no_browser, Toast.LENGTH_LONG).show()
+}
+
+/** Où trouver des patrons. « Libre » et « gratuit » ne donnent pas les mêmes droits : la description le précise. */
+enum class Site(val title: String, val about: Int, val url: String) {
+    FREESEWING("FreeSewing", R.string.site_freesewing, "https://freesewing.eu/designs/"),
+    MOOD("Mood Sewciety", R.string.site_mood, "https://blog.moodfabrics.com/category/free-sewing-patterns/"),
+    PEPPERMINT("Peppermint Magazine", R.string.site_peppermint, "https://peppermintmag.com/sewing-school/?pattern-category=free"),
 }
 
 /** Intercepte le geste retour tant que [enabled] est vrai, sur toutes les versions d'Android. */

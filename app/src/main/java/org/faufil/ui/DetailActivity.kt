@@ -6,7 +6,6 @@ import android.content.ActivityNotFoundException
 import android.content.ClipData
 import android.content.Context
 import android.content.Intent
-import android.net.Uri
 import android.os.Bundle
 import android.text.format.Formatter
 import android.view.View
@@ -175,13 +174,6 @@ class DetailActivity : Activity() {
     }
 
     private fun change(edit: (Pattern) -> Pattern) = App.async({ library.pattern(id)?.let { library.save(edit(it)) } }) { reload() }
-
-    /** L'app concernée si elle est installée, sinon le navigateur : Faufil lui-même n'a pas accès à Internet. */
-    private fun browse(url: String) = try {
-        startActivity(Intent(Intent.ACTION_VIEW, Uri.parse(url)).addCategory(Intent.CATEGORY_BROWSABLE))
-    } catch (_: ActivityNotFoundException) {
-        Toast.makeText(this, R.string.no_browser, Toast.LENGTH_LONG).show()
-    }
 
     private fun askLink() {
         val view = layoutInflater.inflate(R.layout.dialog_link, null)

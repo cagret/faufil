@@ -146,6 +146,12 @@
     <string name="link_added">Added to “%1$s”</string>
     <string name="replace_photo">“%1$s” already has a photo. Replace it?</string>
     <string name="replace">Replace</string>
+    <string name="option_find">Find free patterns</string>
+    <string name="option_find_text">Sites where you can download some at no cost</string>
+    <string name="sites_hint">Download the PDF in your browser, then share it to Faufil: it files itself.</string>
+    <string name="site_freesewing">Open source and made to your measurements.</string>
+    <string name="site_mood">Free of charge, from a fabric shop.</string>
+    <string name="site_peppermint">Free of charge, from a magazine.</string>
     <plurals name="pages"><item quantity="one">%d page</item><item quantity="other">%d pages</item></plurals>
     <plurals name="filed"><item quantity="one">%d item filed</item><item quantity="other">%d items filed</item></plurals>
     <plurals name="to_check"><item quantity="one">%d to check</item><item quantity="other">%d to check</item></plurals>

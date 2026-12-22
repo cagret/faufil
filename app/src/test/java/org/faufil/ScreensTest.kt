@@ -67,6 +67,17 @@ class ScreensTest {
         assertEquals(EditActivity::class.java.name, shadowOf(main).nextStartedActivity.component!!.className)
     }
 
+    @Test fun sitesDePatronsLibres() {
+        val main = Robolectric.setupActivity(MainActivity::class.java)
+        waitFor("écran vide") { main.shown(R.id.empty_library) }
+        main.findViewById<View>(R.id.option_find).performClick()
+        val row = ShadowAlertDialog.getLatestAlertDialog().findViewById<TextView>(R.id.name)
+        assertEquals("FreeSewing", row.text)
+        ((row.parent as View).parent as View).performClick()
+        assertEquals("https://freesewing.eu/designs/", shadowOf(main).nextStartedActivity.dataString)
+        assertTrue(Site.entries.all { it.url.startsWith("https://") })
+    }
+
     @Test fun listeParRayonEtRecherche() {
         app.library.save(Pattern(name = "Robe Éléa", brand = "Burda", category = Category.ROBE, sizes = "34–46"))
         app.library.save(Pattern(name = "Lou", category = Category.JUPE))

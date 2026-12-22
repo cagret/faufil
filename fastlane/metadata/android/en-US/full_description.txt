@@ -7,6 +7,7 @@ Faufil is a library for your PDF sewing patterns. Drop in a file: the app reads 
 * Cards for your paper patterns, with where they are kept
 * Progress (to sew, in progress, sewn), free tags and cover photos
 * Looks up sewn examples on Pinterest and Instagram, and keeps links on the pattern's card
+* Shortcuts to sites with open source or free patterns
 * Instant search by name, brand, size, audience or note
 * Your sorted library also shows up in Android's Files app
 * Backs up to a plain ZIP organised in folders
